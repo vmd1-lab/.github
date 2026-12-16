@@ -29,13 +29,13 @@ The manifests behind a self-hosted cluster that spans three countries, reconcile
 </td>
 <td width="50%" valign="top">
 
-### [Edge node image](https://github.com/vmd1-lab/edge-node-image)
+### [Talaria](https://github.com/vmd1-lab/talaria)
 
-A read-only Debian 13 image for 1 GB edge nodes, with A/B updates and a node agent.
+A read-only Debian 13 edge node image for 1 GB machines, with A/B updates and a node agent.
 
-<a href="https://github.com/vmd1-lab/edge-node-image/commits"><img src="https://img.shields.io/github/last-commit/vmd1-lab/edge-node-image?style=flat" alt="Last commit"></a> <img src="https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white" alt="Debian"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
+<a href="https://github.com/vmd1-lab/talaria/commits"><img src="https://img.shields.io/github/last-commit/vmd1-lab/talaria?style=flat" alt="Last commit"></a> <img src="https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white" alt="Debian"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
 
-<a href="https://github.com/vmd1-lab/edge-node-image">Code</a>
+<a href="https://github.com/vmd1-lab/talaria">Code</a>
 
 </td>
 </tr>
